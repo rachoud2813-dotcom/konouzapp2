@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.Konouz" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/nav_system</item>
+        <item name="android:navigationBarColor">@color/nav_system</item>
+    </style>
+
+    <style name="Theme.Konouz" parent="Base.Theme.Konouz" />
+
+    <!-- شاشة النظام قبل الفيديو: خلفية بلون الفيديو وبدون أيقونة -->
+    <style name="Theme.Konouz.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_empty</item>
+        <item name="postSplashScreenTheme">@style/Theme.Konouz</item>
+    </style>
+
+    <!-- شريط التنقل: بلا كبسولة تحديد، والتحديد باللون الذهبي فقط -->
+    <style name="KonouzNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+        <!-- مساحة أقل حول الأيقونة حتى يتّسع الصف (64dp) لها وللنص مع فراغ بينهما -->
+        <item name="android:height">24dp</item>
+    </style>
+
+    <style name="KonouzNavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- الزر المركزي دائري (الافتراضي في Material 3 مربع بزوايا مستديرة) -->
+    <style name="KonouzFabCircle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- صف في شاشة الحساب -->
+    <style name="KonouzAccountRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#0F1D3A</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>

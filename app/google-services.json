@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531545530008",
+    "project_id": "konouz-193e4",
+    "storage_bucket": "konouz-193e4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531545530008:android:67b04e8efd023f1b72baed",
+        "android_client_info": {
+          "package_name": "com.kkonouz.store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf1jedTefXas3ExXzLSsKjjGiMTieC5Qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

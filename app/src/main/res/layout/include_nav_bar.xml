@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- نفس شريط التنقل في الشاشة الرئيسية، للشاشات الأصلية. الزر الدائري يبرز 40dp فوق الحافة العليا (clipChildren=false في الأب). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <com.kkonouz.store.NotchedBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottomNav"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"
+            app:elevation="0dp"
+            app:itemActiveIndicatorStyle="@style/KonouzNavIndicator"
+            app:itemIconSize="20dp"
+            app:itemPaddingBottom="8dp"
+            app:itemPaddingTop="10dp"
+            app:itemIconTint="@color/nav_item_icon"
+            app:itemTextAppearanceActive="@style/KonouzNavLabel"
+            app:itemTextAppearanceInactive="@style/KonouzNavLabel"
+            app:itemTextColor="@color/nav_item_text"
+            app:labelVisibilityMode="labeled"
+            app:menu="@menu/bottom_nav" />
+    </com.kkonouz.store.NotchedBarLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabSearch"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="-9dp"
+        android:contentDescription="@string/nav_search"
+        app:backgroundTint="@color/nav_fab"
+        app:borderWidth="0dp"
+        app:elevation="0dp"
+        app:fabCustomSize="34dp"
+        app:maxImageSize="20dp"
+        app:shapeAppearanceOverlay="@style/KonouzFabCircle"
+        app:srcCompat="@drawable/ic_search"
+        app:tint="@color/nav_gold" />
+</FrameLayout>

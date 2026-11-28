@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1F4E5F</color>
+    <color name="brand_dark">#143642</color>
+    <color name="white">#FFFFFF</color>
+    <!-- لون خلفية الأيقونة وشاشة البداية (الأزرق الداكن في الشعار) -->
+    <color name="ic_launcher_background">#02083E</color>
+    <!-- خلفية الفيديو الفاتحة: تتطابق مع شاشة النظام لتجنّب أي وميض -->
+    <color name="splash_background">#E3E3ED</color>
+    <!-- شريط التنقل السفلي: الهوية البصرية لدار كنوز: كحلي #153E8E، أزرق ملكي #2356C1، ذهبي #D5B258 -->
+    <color name="nav_bar">#153E8E</color>
+    <color name="nav_gold">#D5B258</color>
+    <color name="nav_fab">#E8ECF8</color>
+    <color name="nav_system">#0F2D6B</color>
+    <color name="nav_royal">#2356C1</color>
+    <color name="nav_inactive">#B9BCD9</color>
+    <color name="surface">#F4F6FC</color>
+    <color name="card_stroke">#E3E8F5</color>
+    <color name="icon_circle">#E8EEFB</color>
+    <color name="gold_soft">#FAEFCF</color>
+    <color name="gold_text">#8C6A12</color>
+    <color name="ok_text">#1E7A4F</color>
+    <color name="ok_bg">#E1F3E9</color>
+    <color name="warn_text">#9A5B00</color>
+    <color name="warn_bg">#FFF0D2</color>
+    <color name="danger_text">#B3261E</color>
+    <color name="danger_bg">#FDE9E7</color>
+</resources>

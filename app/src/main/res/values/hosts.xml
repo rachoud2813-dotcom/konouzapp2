@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        مضيفات بوابة الدفع التي تُفتح داخل التطبيق (https فقط). مدخل يبدأ بـ "*." يعني كل النطاقات الفرعية
+        لذلك النطاق (ولا يشمل النطاق نفسه، فهو مدرج وحده). تتبّع مسار الدفع في بيئة الاختبار أظهر:
+        test.satim.dz (صفحة البطاقة) وtest2.satim.dz (التحقق 3D Secure). أي مضيف غير مدرج هنا يُفتح في متصفح
+        الجهاز ولن يعود العميل إلى جلسة التطبيق، إلا ما يسمح به مسار الدفع (انظر ALLOW_ANY_HTTPS_DURING_PAYMENT).
+    -->
+    <string-array name="payment_hosts">
+        <item>satim.dz</item>
+        <item>*.satim.dz</item>
+        <item>cib.satim.dz</item>
+        <item>test.satim.dz</item>
+        <item>test2.satim.dz</item>
+    </string-array>
+</resources>

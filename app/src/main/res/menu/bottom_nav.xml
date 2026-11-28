@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/nav_home" android:title="@string/nav_home" />
+    <item android:id="@+id/nav_categories" android:icon="@drawable/nav_categories" android:title="@string/nav_categories" />
+    <!-- الوسط: النص «بحث» هنا والزر الدائري البارز فوقه (fabSearch) -->
+    <item android:id="@+id/nav_search" android:icon="@drawable/ic_nav_blank" android:title="@string/nav_search" />
+    <item android:id="@+id/nav_authors" android:icon="@drawable/nav_authors" android:title="@string/nav_authors" />
+    <item android:id="@+id/nav_account" android:icon="@drawable/nav_account" android:title="@string/nav_account" />
+</menu>
